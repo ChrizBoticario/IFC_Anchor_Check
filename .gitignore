@@ -1,0 +1,7 @@
+/Portfolio/
+/Tests/
+/Samples/
+/Results/
+/.venv/
+__pycache__/
+*.py[cod]

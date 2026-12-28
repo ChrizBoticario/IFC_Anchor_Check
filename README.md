@@ -1,12 +1,6 @@
-# 1. Name
-
-IFC Anchor Check
-
-# 2. Description
+# IFC Anchor Check
 
 IFC Anchor Check is a local command-line research kit for building information modelling (BIM) and geographic information system (GIS) coordinators. It compares marker origins in an exported Industry Foundation Classes (IFC) file with separately approved map coordinates. It records the result for each marker in a JSON receipt. This version supports Windows x64 with Python 3.11.
-
-# 3. Sample Situation Problem
 
 A coordinator receives a building model for a map handoff. The export declares the expected coordinate reference system, but its placement can be incorrect. The coordinator has the IFC4 export and a separate table of approved locations for three marker IDs.
 
@@ -16,7 +10,7 @@ A coordinator receives a building model for a map handoff. The export declares t
 
 In the synthetic scenario, all three controls pass in the clean export. A 0.20 m easting shift puts all three controls outside the sample tolerance of 0.05 m. A model with no map conversion gives `not_assessed`.
 
-# 4. Download, Install and Run
+# Download, Install and Run
 
 1. Install 64-bit Python 3.11 with the Windows `py` launcher if needed. See the [Python Windows guide](https://docs.python.org/3.11/using/windows.html).
 2. Open PowerShell.
